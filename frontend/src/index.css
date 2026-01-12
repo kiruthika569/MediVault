@@ -1,0 +1,81 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Background */
+.medivault-bg {
+  height: 100vh;
+  background: radial-gradient(circle at top, #0ea5e9, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Card */
+.medivault-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+  padding: 42px 36px;
+  border-radius: 20px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.45);
+}
+
+/* Title */
+.medivault-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 26px;
+  text-shadow: 0 0 18px rgba(56, 189, 248, 0.9);
+}
+
+/* Inputs */
+.medivault-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.3);
+  color: #020617;
+  font-size: 15px;
+  outline: none;
+}
+
+.medivault-input::placeholder {
+  color: #334155;
+}
+
+/* Login Button */
+.medivault-login {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  color: white;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.medivault-login:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+}
+
+/* Divider */
+.divider {
+  color: white;
+  font-size: 13px;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,103 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', monospace;
+}
+
+.login-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #0c0c0c 0%,
+    #1a0033 25%,
+    #0f0f23 50%,
+    #1a1a2e 75%,
+    #16213e 100%
+  );
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0, 245, 255, 0.2);
+}
+
+.login-title {
+  font-size: 3rem;
+  color: #00f5ff;
+  margin-bottom: 30px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #00f5ff, #0077cc);
+  color: white;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ========================= */
+/* ✅ ONLY ADDED CORRECTIONS */
+/* ========================= */
+
+.or-text {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+/* Google button wrapper */
+.google-btn-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Force Google iframe full width */
+.google-btn-wrapper iframe {
+  width: 100% !important;
+}
+
+/* Match Google button to Login button */
+.google-btn-wrapper button {
+  width: 100% !important;
+  height: 48px !important;
+  border-radius: 10px !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  background: linear-gradient(45deg, #00f5ff, #0077cc) !important;
+  color: white !important;
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.8) !important;
+}
